@@ -1,0 +1,235 @@
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.exe
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.deps.json
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.runtimeconfig.json
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Core.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Identity.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Humanizer.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.SqlServer.Server.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\Mono.TextTemplating.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Memory.Data.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Runtime.Caching.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Encodings.Web.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Json.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\msalruntime.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Form1.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinForms.CF340A35.Up2Date
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\refint\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\ref\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.BrandFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.MainFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.exe
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.deps.json
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.runtimeconfig.json
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Core.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Identity.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Humanizer.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.SqlServer.Server.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Mono.TextTemplating.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Memory.Data.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Runtime.Caching.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Encodings.Web.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Json.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\msalruntime.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Form1.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.BrandCUDFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.BrandFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.MainFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinForms.CF340A35.Up2Date
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\refint\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\ref\WinFormsApp2.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.ProductFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.ProductCUDFrm.resources
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+D:\BBU\Codes\Year2_2\Personal_App_Dev\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.OrderFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.exe
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.deps.json
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.runtimeconfig.json
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Core.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Azure.Identity.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Humanizer.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Data.SqlClient.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.SqlServer.Server.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Mono.TextTemplating.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Memory.Data.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Runtime.Caching.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Encodings.Web.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\System.Text.Json.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\msalruntime.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\bin\Debug\net6.0-windows\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.AssemblyReference.cache
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Form1.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.BrandCUDFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.BrandFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.MainFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.OrderFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.ProductCUDFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.Forms.ProductFrm.resources
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.AssemblyInfo.cs
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.csproj.CopyComplete
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\refint\WinFormsApp2.dll
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.pdb
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\WinFormsApp2.genruntimeconfig.cache
+D:\Pozz Smos\Destop\Project1\WinFormsApp2\obj\Debug\net6.0-windows\ref\WinFormsApp2.dll

@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\forms\\orderfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:forms\\orderfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\services\\crudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:services\\crudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\forms\\orderfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:forms\\orderfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\models\\request\\orderitemsdisplayresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:models\\request\\orderitemsdisplayresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\models\\request\\orderitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:models\\request\\orderitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\services\\comboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:services\\comboxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\forms\\mainfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:forms\\mainfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|d:\\bbu\\codes\\year2_2\\personal_app_dev\\project1\\winformsapp2\\forms\\mainfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0315A13B-A4B4-4AE1-925C-A732C5D21FA6}|WinFormsApp2.csproj|solutionrelative:forms\\mainfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderFrm.cs [Design]",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\OrderFrm.cs",
+              "RelativeDocumentMoniker": "Forms\\OrderFrm.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\OrderFrm.cs [Design]",
+              "RelativeToolTip": "Forms\\OrderFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T02:47:58.03Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderFrm.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\OrderFrm.cs",
+              "RelativeDocumentMoniker": "Forms\\OrderFrm.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\OrderFrm.cs",
+              "RelativeToolTip": "Forms\\OrderFrm.cs",
+              "ViewState": "AQIAAIcAAAAAAAAAAAAmwJMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T08:04:10.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItemsDisplayResponse.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Models\\Request\\OrderItemsDisplayResponse.cs",
+              "RelativeDocumentMoniker": "Models\\Request\\OrderItemsDisplayResponse.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Models\\Request\\OrderItemsDisplayResponse.cs",
+              "RelativeToolTip": "Models\\Request\\OrderItemsDisplayResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T07:41:02.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CRUDService.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Services\\CRUDService.cs",
+              "RelativeDocumentMoniker": "Services\\CRUDService.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Services\\CRUDService.cs",
+              "RelativeToolTip": "Services\\CRUDService.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAqwCoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T06:08:03.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComboxService.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Services\\ComboxService.cs",
+              "RelativeDocumentMoniker": "Services\\ComboxService.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Services\\ComboxService.cs",
+              "RelativeToolTip": "Services\\ComboxService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T05:54:32.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainFrm.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\MainFrm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainFrm.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\MainFrm.cs",
+              "RelativeToolTip": "Forms\\MainFrm.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAIAxwCoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T04:18:50.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainFrm.cs [Design]",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\MainFrm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainFrm.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Forms\\MainFrm.cs [Design]",
+              "RelativeToolTip": "Forms\\MainFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T04:17:46.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItemRequest.cs",
+              "DocumentMoniker": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Models\\Request\\OrderItemRequest.cs",
+              "RelativeDocumentMoniker": "Models\\Request\\OrderItemRequest.cs",
+              "ToolTip": "D:\\BBU\\Codes\\Year2_2\\Personal_App_Dev\\Project1\\WinFormsApp2\\Models\\Request\\OrderItemRequest.cs",
+              "RelativeToolTip": "Models\\Request\\OrderItemRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T04:01:27.508Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
